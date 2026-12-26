@@ -1,4 +1,4 @@
-# Dados do Ementário: TST, 2022 (o TRF4 entra quando a coleta acabar)
+# Dados do Ementário: TST de 2022 e TJRR
 
 Este repositório só publica os arquivos de dados da pesquisa de jurisprudência. O site e o código ficam em
 [projeto-jurisprudencia](https://github.com/arthurbcanfild/projeto-jurisprudencia).
