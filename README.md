@@ -1,4 +1,4 @@
-# Dados do Ementário: TST de 2022, TJRR, começo do TJSC (2022) e turmas recursais de SC
+# Dados do Ementário: STF, TST de 2022, TJRR, começo do TJSC (2022) e turmas recursais de SC
 
 Este repositório só publica os arquivos de dados da pesquisa de jurisprudência. O site e o código ficam em
 [projeto-jurisprudencia](https://github.com/arthurbcanfild/projeto-jurisprudencia).
