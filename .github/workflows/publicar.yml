@@ -8,4 +8,4 @@ concurrency: { group: publicar, cancel-in-progress: true }
 jobs:
   publicar:
     uses: arthurbcanfild/projeto-jurisprudencia/.github/workflows/publicar-dados.yml@main
-    with: { tribunais: "${{ inputs.tribunais || 'STF TST-2022 TJRR TJSC-inicio TRSC' }}" }
+    with: { tribunais: "${{ inputs.tribunais || 'STF TST-2022 TJRR TJSC-inicio TRSC STJ-integras@2025- TRESC TSE' }}" }
